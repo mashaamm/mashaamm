@@ -10,10 +10,10 @@ What comes next: [public roadmap](https://github.com/users/mashaamm/projects/2)
 
 | Project | What it is |
 |---|---|
-| [Zurich Twin](https://mashaamm.github.io/zurich-twin/) | A digital twin of Zurich's Kreis 1: 3D map, live parking, trams and buses from the city's open data |
+| [Zurich Twin](https://mashaamm.github.io/zurich-twin/) | A digital twin of Zurich's Kreis 1: 3D map, live parking, trams and buses from the city's open data ([code](https://github.com/mashaamm/zurich-twin)) |
 | [Soil World](https://mashaamm.github.io/soil-world/) | Why soil matters: a kids' journey, a soil globe and a farmer's sandbox |
 | [AI Showroom](https://mashaamm.github.io/showroom/) | A walk-in 3D gallery of 33 real projects people built with AI |
-| [Wildmere](https://mashaamm.github.io/wildmere/) | A walkable fantasy island game |
+| [Wildmere](https://mashaamm.github.io/wildmere/) | A walkable fantasy island game ([code](https://github.com/mashaamm/wildmere)) |
 
 #### Research
 
