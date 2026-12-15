@@ -4,6 +4,8 @@ I build things to understand them: data maps, research pages and small games. I 
 
 **See everything at [mashaamm.github.io](https://mashaamm.github.io/)**
 
+What comes next: [public roadmap](https://github.com/users/mashaamm/projects/2)
+
 #### Demos
 
 | Project | What it is |
